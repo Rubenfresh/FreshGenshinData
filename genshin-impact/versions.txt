@@ -3209,8 +3209,35 @@
                 ]
             }
         ]
-    }
-
+    },
+  {
+    "number": 7.3,
+    "date": "2026-12-16",
+    "image": "https://i.imgur.com/hZighOF.jpeg",
+    "opacity": 0.4,
+    "banners": [
+      {
+        "characters": [
+          123
+        ]
+      },
+      {
+        "characters": [
+          124
+        ]
+      },
+      {
+        "characters": [
+          111
+        ]
+      },
+      {
+        "characters": [
+          114
+        ]
+      }
+    ]
+  }
 ]
 
 
