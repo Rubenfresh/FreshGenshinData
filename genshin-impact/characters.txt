@@ -1606,7 +1606,33 @@
         "modelType": "Medium Male",
         "birthDay": "2024-02-08",
         "bannerType": "limited"
-    }
+    },
+  {
+    "id": 123,
+    "rating": 5,
+    "name": "Anastasya",
+    "image": "https://i.imgur.com/zu6mYK6.png",
+    "wlImage": "https://i.imgur.com/KMgHhXq.png",
+    "element": "Cryo",
+    "weapon": "Bow",
+    "region": "Snezhnaya",
+    "modelType": "Tall Female",
+    "birthDay": "2024-12-22",
+    "bannerType": "limited"
+  },
+  {
+    "id": 124,
+    "rating": 5,
+    "name": "Danica",
+    "image": "https://i.imgur.com/nFwly0h.png",
+    "wlImage": "https://i.imgur.com/SfmcVhp.png",
+    "element": "Electro",
+    "weapon": "Claymore",
+    "region": "Snezhnaya",
+    "modelType": "Tall Female",
+    "birthDay": "2024-04-09",
+    "bannerType": "limited"
+  }
 ]
 
 
