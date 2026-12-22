@@ -311,7 +311,7 @@
     "rating": 5,
     "name": "Tartaglia",
     "image": "https://i.ibb.co/gwbffhv/tartaglia.png",
-    "wlImage": "https://i.imgur.com/mSZUQ0X.png",
+    "wlImage": "https://i.imgur.com/qlufueY.png",
     "element": "Hydro",
     "weapon": "Bow",
     "region": "Snezhnaya",
